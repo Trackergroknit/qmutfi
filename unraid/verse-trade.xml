@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Container version="2">
+  <Name>VERSE-TRADE</Name>
+  <Repository>ghcr.io/hondraz/verse-trade:latest</Repository>
+  <Registry>https://ghcr.io</Registry>
+  <Network>bridge</Network>
+  <MyIP/>
+  <Shell>sh</Shell>
+  <Privileged>false</Privileged>
+  <Support>https://github.com/Hondraz/VERSE-TRADE/issues</Support>
+  <Project>https://github.com/Hondraz/VERSE-TRADE</Project>
+  <Overview>CZ: Vlastní obchodní centrum pro Star Citizen. Doporučuje obchodní trasy z UEX tržních dat, sleduje mise a obchodní relace, kapitál a sezóny, sklady, flotilu, Market Watch a komunitní Datarunner reporty. Součástí jsou moduly Salvage, Mining a Refueling. Uživatelské rozhraní je v češtině. Neoficiální fanouškovský projekt, není spojený s Cloud Imperium Games.[br][br]EN: Self-hosted Star Citizen trading command center. It recommends cargo routes from UEX market data and tracks missions and trading sessions, capital and seasons, warehouses, fleet, Market Watch opportunities and community Datarunner reports. Salvage, Mining and Refueling modules are included. The user interface is in Czech. Unofficial fan project, not affiliated with Cloud Imperium Games.</Overview>
+  <Category>Tools: Productivity: GameServers:</Category>
+  <WebUI>http://[IP]:[PORT:8090]</WebUI>
+  <TemplateURL>https://raw.githubusercontent.com/Hondraz/VERSE-TRADE/main/unraid/verse-trade.xml</TemplateURL>
+  <Icon>https://raw.githubusercontent.com/Hondraz/VERSE-TRADE/main/verse-icon.svg</Icon>
+  <ExtraParams/>
+  <PostArgs/>
+  <CPUset/>
+  <DateInstalled/>
+  <DonateText/>
+  <DonateLink/>
+  <Description>CZ: Po instalaci otevřete WebUI a dokončete první nastavení pomocí jednorázového tokenu v souboru setup-token.txt v datové složce. Data pravidelně zálohujte, obsahují databázi, účet a klíče. Pro Web Push, PWA a zadávání UEX klíčů používejte HTTPS přes reverzní proxy.[br][br]EN: After installation, open the WebUI and complete first-time setup with the one-time token in setup-token.txt in the data folder. Back up the data folder regularly; it contains the database, account and keys. Use HTTPS through a reverse proxy for Web Push, PWA installation and entering UEX keys.</Description>
+  <Config Name="WebUI Port" Target="8090" Default="8090" Mode="tcp" Description="Port webového rozhraní / Web interface port" Type="Port" Display="always" Required="true" Mask="false">8090</Config>
+  <Config Name="App Data" Target="/data" Default="/mnt/user/appdata/verse-trade" Mode="rw" Description="Databáze, klíče a instalační token / Database, keys and setup token" Type="Path" Display="always" Required="true" Mask="false">/mnt/user/appdata/verse-trade</Config>
+  <Config Name="VAPID_SUBJECT" Target="VAPID_SUBJECT" Default="https://example.org" Mode="" Description="Kontaktní URL nebo mailto: pro Web Push; nastavte vlastní / Contact URL or mailto: for Web Push; set your own" Type="Variable" Display="advanced" Required="false" Mask="false">https://example.org</Config>
+  <Config Name="COOKIE_SECURE" Target="COOKIE_SECURE" Default="" Mode="" Description="Nastavte 1, pokud aplikace běží za HTTPS / Set to 1 when the app runs behind HTTPS" Type="Variable" Display="advanced" Required="false" Mask="false"/>
+</Container>

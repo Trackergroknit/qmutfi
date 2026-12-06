@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CommunityApplications>
+  <Profile>CZ: VERSE-TRADE je vlastní obchodní centrum pro Star Citizen provozované na vašem Unraid serveru. Doporučuje obchodní trasy z UEX dat a sleduje mise, kapitál, sklady, flotilu, Market Watch a Datarunner reporty. Podpora probíhá přes GitHub Issues. EN: VERSE-TRADE is a self-hosted Star Citizen trading command center for your Unraid server. It recommends cargo routes from UEX data and tracks missions, capital, warehouses, fleet, Market Watch and Datarunner reports. Support is provided through GitHub Issues.</Profile>
+  <Icon>https://raw.githubusercontent.com/Hondraz/VERSE-TRADE/main/verse-icon.svg</Icon>
+  <WebPage>https://github.com/Hondraz/VERSE-TRADE</WebPage>
+  <Forum>https://github.com/Hondraz/VERSE-TRADE/issues</Forum>
+</CommunityApplications>

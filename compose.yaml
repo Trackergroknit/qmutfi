@@ -1,0 +1,16 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+services:
+  verse-trade:
+    build: .
+    image: verse-trade:1.6.0
+    container_name: verse-trade
+    ports:
+      - "8090:8090"
+    environment:
+      DATA_DIR: /data
+      PORT: 8090
+      VAPID_SUBJECT: ${VAPID_SUBJECT:-https://example.org}
+      COOKIE_SECURE: ${COOKIE_SECURE:-}
+    volumes:
+      - ./data:/data
+    restart: unless-stopped

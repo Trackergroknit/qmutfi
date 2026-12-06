@@ -1,0 +1,28 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+# Runtime data: database, keys, setup token. Never commit.
+data/
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+setup-token.txt
+connect-updates/
+
+# Secrets and local config
+.env
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Backups and archives
+*-backup*
+*.zip
+*.tar.gz
+
+# OS/editor
+.DS_Store
+.idea/
+.vscode/

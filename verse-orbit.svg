@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice" role="img" aria-labelledby="title desc">
+  <title id="title">VERSE orbital background</title>
+  <desc id="desc">Dark space scene with a glowing orbital ring and a stylized letter V.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a1c30"/>
+      <stop offset="0.55" stop-color="#071522"/>
+      <stop offset="1" stop-color="#030912"/>
+    </linearGradient>
+    <radialGradient id="planet" cx="0.38" cy="0.3" r="0.85">
+      <stop offset="0" stop-color="#3d7ea6"/>
+      <stop offset="0.45" stop-color="#173d5c"/>
+      <stop offset="1" stop-color="#071522"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="0.72" cy="0.42" r="0.55">
+      <stop offset="0" stop-color="#2f9fd8" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#2f9fd8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="v" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#b8f1ff" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#2f9fd8" stop-opacity="0.75"/>
+    </linearGradient>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#bg)"/>
+  <rect width="1920" height="1080" fill="url(#glow)"/>
+  <g fill="#dff6ff">
+    <circle cx="140" cy="120" r="2.5" opacity="0.8"/><circle cx="360" cy="240" r="2" opacity="0.6"/>
+    <circle cx="620" cy="110" r="3" opacity="0.7"/><circle cx="880" cy="300" r="2" opacity="0.5"/>
+    <circle cx="1120" cy="150" r="2.5" opacity="0.8"/><circle cx="1510" cy="120" r="2" opacity="0.6"/>
+    <circle cx="1760" cy="260" r="3" opacity="0.7"/><circle cx="240" cy="760" r="2" opacity="0.5"/>
+    <circle cx="520" cy="920" r="2.5" opacity="0.6"/><circle cx="1640" cy="880" r="2" opacity="0.6"/>
+    <circle cx="1830" cy="700" r="2.5" opacity="0.7"/><circle cx="980" cy="860" r="2" opacity="0.45"/>
+  </g>
+  <circle cx="1420" cy="470" r="330" fill="url(#planet)" opacity="0.9"/>
+  <ellipse cx="1420" cy="470" rx="560" ry="150" fill="none" stroke="#7fe0ed" stroke-width="5" opacity="0.65" transform="rotate(-16 1420 470)"/>
+  <ellipse cx="1420" cy="470" rx="640" ry="185" fill="none" stroke="#63d7f2" stroke-width="3" opacity="0.32" transform="rotate(-16 1420 470)"/>
+  <path d="M1260 300 L1420 650 L1580 300 L1504 300 L1420 512 L1336 300 Z" fill="url(#v)"/>
+  <circle cx="1888" cy="318" r="14" fill="#73e5b3"/>
+  <path d="M0 930 C420 830 760 1010 1180 920 C1500 852 1720 930 1920 880 L1920 1080 L0 1080 Z" fill="#04101d" opacity="0.72"/>
+</svg>

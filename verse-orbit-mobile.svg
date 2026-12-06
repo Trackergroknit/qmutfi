@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice" role="img" aria-labelledby="title desc">
+  <title id="title">VERSE orbital background</title>
+  <desc id="desc">Dark portrait space scene with a glowing orbital ring and a stylized letter V.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a1c30"/>
+      <stop offset="0.55" stop-color="#071522"/>
+      <stop offset="1" stop-color="#030912"/>
+    </linearGradient>
+    <radialGradient id="planet" cx="0.38" cy="0.3" r="0.85">
+      <stop offset="0" stop-color="#3d7ea6"/>
+      <stop offset="0.45" stop-color="#173d5c"/>
+      <stop offset="1" stop-color="#071522"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="0.65" cy="0.34" r="0.6">
+      <stop offset="0" stop-color="#2f9fd8" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#2f9fd8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="v" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#b8f1ff" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#2f9fd8" stop-opacity="0.75"/>
+    </linearGradient>
+  </defs>
+  <rect width="1080" height="1920" fill="url(#bg)"/>
+  <rect width="1080" height="1920" fill="url(#glow)"/>
+  <g fill="#dff6ff">
+    <circle cx="110" cy="180" r="3" opacity="0.8"/><circle cx="330" cy="420" r="2.5" opacity="0.6"/>
+    <circle cx="820" cy="220" r="3" opacity="0.7"/><circle cx="950" cy="620" r="2.5" opacity="0.6"/>
+    <circle cx="160" cy="980" r="2.5" opacity="0.5"/><circle cx="900" cy="1320" r="3" opacity="0.6"/>
+    <circle cx="240" cy="1620" r="2.5" opacity="0.6"/><circle cx="700" cy="1760" r="2" opacity="0.5"/>
+  </g>
+  <circle cx="680" cy="660" r="360" fill="url(#planet)" opacity="0.9"/>
+  <ellipse cx="680" cy="660" rx="560" ry="155" fill="none" stroke="#7fe0ed" stroke-width="5" opacity="0.65" transform="rotate(-16 680 660)"/>
+  <ellipse cx="680" cy="660" rx="640" ry="190" fill="none" stroke="#63d7f2" stroke-width="3" opacity="0.32" transform="rotate(-16 680 660)"/>
+  <path d="M500 470 L680 880 L860 470 L772 470 L680 712 L588 470 Z" fill="url(#v)"/>
+  <circle cx="1030" cy="500" r="15" fill="#73e5b3"/>
+  <path d="M0 1640 C260 1540 520 1720 780 1630 C920 1582 1010 1620 1080 1590 L1080 1920 L0 1920 Z" fill="#04101d" opacity="0.72"/>
+</svg>

@@ -1,0 +1,5 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+argon2-cffi>=23.1,<26
+cryptography>=42,<48
+pywebpush>=2.1,<3
+Pillow>=11,<13

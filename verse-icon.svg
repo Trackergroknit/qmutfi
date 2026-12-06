@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">VERSE</title>
+  <desc id="desc">Light blue letter V inside an orbital ring on a dark navy background.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d2136"/>
+      <stop offset="1" stop-color="#050d18"/>
+    </linearGradient>
+    <linearGradient id="v" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#b8f1ff"/>
+      <stop offset="0.55" stop-color="#63d7f2"/>
+      <stop offset="1" stop-color="#2f9fd8"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.42" r="0.55">
+      <stop offset="0" stop-color="#2f9fd8" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#2f9fd8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="url(#bg)"/>
+  <rect width="512" height="512" rx="96" fill="url(#glow)"/>
+  <g fill="#cfefff">
+    <circle cx="92" cy="104" r="3" opacity="0.8"/>
+    <circle cx="420" cy="82" r="2.5" opacity="0.7"/>
+    <circle cx="448" cy="392" r="3" opacity="0.6"/>
+    <circle cx="72" cy="414" r="2.5" opacity="0.7"/>
+    <circle cx="150" cy="448" r="2" opacity="0.5"/>
+    <circle cx="386" cy="452" r="2" opacity="0.5"/>
+  </g>
+  <ellipse cx="256" cy="256" rx="196" ry="196" fill="none" stroke="#7fe0ed" stroke-width="7" opacity="0.9"/>
+  <ellipse cx="256" cy="256" rx="196" ry="78" fill="none" stroke="#63d7f2" stroke-width="5" opacity="0.45" transform="rotate(-18 256 256)"/>
+  <path d="M138 142 L256 382 L374 142 L318 142 L256 286 L194 142 Z" fill="url(#v)"/>
+  <circle cx="414" cy="158" r="17" fill="#73e5b3"/>
+  <circle cx="414" cy="158" r="17" fill="none" stroke="#d9fff1" stroke-width="4" opacity="0.85"/>
+</svg>
